@@ -6,10 +6,16 @@ A highly-optimized, responsive, and fully accessible news portal application bui
 
 ## ⚡ Quick Start (Single Command)
 
-To install all dependencies, start the application server, run the Lighthouse performance audit suite, generate the JSON reports, and shut down the server, run the following single command in the repository root:
+To install all dependencies, start the application server, and run the automated Lighthouse performance audits, run the following command:
 
 ```bash
 npm install && npm run test:all
+```
+
+Alternatively, to install dependencies and start the server so it remains running for manual testing:
+
+```bash
+npm install && npm start
 ```
 
 ---
