@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f24"/>
+      <stop offset="100%" stop-color="#070a14"/>
+    </linearGradient>
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="100%" stop-color="#4facfe"/>
+    </linearGradient>
+    <linearGradient id="neonPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f355da"/>
+      <stop offset="100%" stop-color="#7000ff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.03)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g1)"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+  <circle cx="200" cy="150" r="100" fill="url(#neonCyan)" opacity="0.1" />
+  <circle cx="600" cy="300" r="150" fill="url(#neonPurple)" opacity="0.1" />
+  <path d="M 100 350 L 300 150 L 500 150 L 700 350" fill="none" stroke="url(#neonCyan)" stroke-width="3" opacity="0.8"/>
+  <path d="M 150 380 L 320 210 L 480 210 L 650 380" fill="none" stroke="url(#neonPurple)" stroke-width="2" opacity="0.5"/>
+  <text x="400" y="240" font-family="monospace" font-size="70" font-weight="bold" fill="url(#neonCyan)" text-anchor="middle">&lt;/&gt;</text>
+  <circle cx="300" cy="150" r="5" fill="#00f2fe"/>
+  <circle cx="500" cy="150" r="5" fill="#00f2fe"/>
+  <circle cx="320" cy="210" r="4" fill="#f355da"/>
+  <circle cx="480" cy="210" r="4" fill="#f355da"/>
+  <line x1="300" y1="150" x2="300" y2="210" stroke="rgba(255,255,255,0.2)" stroke-dasharray="5,5"/>
+  <line x1="500" y1="150" x2="500" y2="210" stroke="rgba(255,255,255,0.2)" stroke-dasharray="5,5"/>
+</svg>

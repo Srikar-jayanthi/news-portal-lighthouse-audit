@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0518"/>
+      <stop offset="100%" stop-color="#020005"/>
+    </linearGradient>
+    <linearGradient id="neonGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39ff14"/>
+      <stop offset="100%" stop-color="#00ffcc"/>
+    </linearGradient>
+    <linearGradient id="neonBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff"/>
+      <stop offset="100%" stop-color="#0066ff"/>
+    </linearGradient>
+    <pattern id="hexGrid" width="30" height="52" patternUnits="userSpaceOnUse">
+      <path d="M 15 0 L 30 8.6 L 30 25.8 L 15 34.4 L 0 25.8 L 0 8.6 Z" fill="none" stroke="rgba(0, 210, 255, 0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g2)"/>
+  <rect width="100%" height="100%" fill="url(#hexGrid)"/>
+  <circle cx="400" cy="225" r="120" fill="url(#neonBlue)" opacity="0.15" />
+  <circle cx="250" cy="300" r="100" fill="#9b51e0" opacity="0.1" />
+  <g transform="translate(370, 160) scale(1.5)" fill="none" stroke="url(#neonBlue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 12 22 C 12 22 21 18 21 12 L 21 5 L 12 2 L 3 5 L 3 12 C 3 18 12 22 12 22 Z" />
+    <rect x="9" y="10" width="6" height="5" rx="1" stroke="url(#neonGreen)" stroke-width="2"/>
+    <path d="M 10 10 V 8 A 2 2 0 0 1 14 8 V 10" stroke="url(#neonGreen)" stroke-width="2"/>
+  </g>
+  <path d="M 100 225 H 330 M 470 225 H 700" stroke="rgba(0, 210, 255, 0.3)" stroke-width="2" stroke-dasharray="5,5"/>
+  <circle cx="330" cy="225" r="4" fill="#00ffcc"/>
+  <circle cx="470" cy="225" r="4" fill="#00ffcc"/>
+</svg>
