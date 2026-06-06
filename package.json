@@ -1,0 +1,21 @@
+{
+  "name": "news-portal-lighthouse-audit",
+  "version": "1.0.0",
+  "description": "A News Portal with Puppeteer and Lighthouse Performance Auditing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:performance": "node tests/performance/lighthouse-articles.test.js && node tests/performance/lighthouse-detail.test.js",
+    "test:all": "concurrently --success first --kill-others \"node server.js\" \"wait-on http://localhost:3000/articles && npm run test:performance\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "lighthouse": "^11.5.0",
+    "puppeteer": "^22.10.0",
+    "wait-on": "^7.2.0"
+  },
+  "private": true
+}
